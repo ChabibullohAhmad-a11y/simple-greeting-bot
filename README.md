@@ -1,6 +1,3 @@
-# simple-greeting-bot
-Simple JavaScript greeting bot script practicing variables and string concatenation.
-
 # JS Greeting Bot
 
 A lightweight JavaScript console program that simulates a greeting bot introducing itself, its location, nicknames, and favorite subject.
